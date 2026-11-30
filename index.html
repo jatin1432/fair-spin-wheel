@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fair Yes or No Spin Wheel</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>Fair Yes or No Wheel</h1>
+    <p class="sub">A tiny spin wheel that picks the result with <code>crypto.getRandomValues</code> <em>before</em> the animation starts.</p>
+    <div class="wheel-box">
+      <div class="pointer"></div>
+      <canvas id="wheel" width="360" height="360"></canvas>
+    </div>
+    <button id="spin">Spin</button>
+    <p id="result" aria-live="polite">&nbsp;</p>
+    <p class="credit">Want custom entries, sounds, winner removal and share links? Try the full
+      <a href="https://wheelofspins.com/yes-or-no-wheel/" target="_blank" rel="noopener">Yes or No Wheel on WheelOfSpins</a>
+      or the <a href="https://wheelofspins.com/random-name-picker/" target="_blank" rel="noopener">Random Name Picker</a>.</p>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
