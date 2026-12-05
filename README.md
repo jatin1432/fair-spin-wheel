@@ -25,6 +25,10 @@ This is a stripped-down version of the wheel used on **[WheelOfSpins](https://wh
 - [How to Build a Fair Spin Wheel: Why Math.random() Isn't Enough](https://wheelofspins.hashnode.dev/how-to-build-a-fair-spin-wheel-why-math-random-isn-t-enough)
 - [Shareable Links Without a Backend](https://dev.to/wheelofspins/shareable-links-without-a-backend-store-your-apps-state-in-the-url-54oc)
 
+## Credits
+
+Developed by [Monday Blues Media](https://www.mondaybluesmedia.com/).
+
 ## License
 
 MIT
